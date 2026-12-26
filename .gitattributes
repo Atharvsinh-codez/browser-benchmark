@@ -1,0 +1,5 @@
+*.csv -text
+fixtures/*.html -text
+*.png binary
+*.mp4 binary
+*.zip binary

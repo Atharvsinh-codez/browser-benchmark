@@ -1,0 +1,24 @@
+{
+  "name": "benchmarks-browsers-light-weight-opensource",
+  "version": "1.0.0",
+  "description": "Offline browser benchmarks with validated DOM extraction and visual capture",
+  "private": true,
+  "scripts": {
+    "test": "python3 validate.py && python3 analyze.py",
+    "pilot": "xvfb-run -a node run.mjs pilot"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "@context-dot-dev/blood-browser": "0.1.1",
+    "@lightpanda/browser": "2.0.6",
+    "@sparticuz/chromium": "158.0.1",
+    "agent-browser": "0.45.1",
+    "playwright": "1.66.1",
+    "pngjs": "7.0.0",
+    "puppeteer-core": "26.3.0",
+    "ws": "8.23.4"
+  }
+}

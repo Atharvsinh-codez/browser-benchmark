@@ -1,0 +1,70 @@
+2026-12-26T10:57:14.651Z single 0 blood
+2026-12-26T10:57:15.543Z single 0 chromium
+2026-12-26T10:57:17.397Z single 0 panda
+panda png 61.415   Colour mismatch at 20,20
+2026-12-26T10:57:17.944Z single 0 firefox
+2026-12-26T10:57:21.309Z single 0 agent
+2026-12-26T10:57:23.172Z single 0 obscura
+2026-12-26T10:57:24.334Z single 0 brave
+2026-12-26T10:57:26.789Z single 0 webkit
+2026-12-26T10:57:32.087Z single 0 puppeteer
+2026-12-26T10:57:33.782Z single 0 servo
+2026-12-26T10:57:35.696Z single 0 plasmate
+plasmate click 129.372   Mismatch: returned 0, expected 834
+plasmate png 354.199   Runtime error: ReferenceError: tick is not defined at <eval>:1
+2026-12-26T10:57:39.199Z single 1 agent
+2026-12-26T10:57:41.026Z single 1 obscura
+2026-12-26T10:57:42.112Z single 1 brave
+2026-12-26T10:57:44.260Z single 1 webkit
+2026-12-26T10:57:48.700Z single 1 puppeteer
+2026-12-26T10:57:50.074Z single 1 servo
+2026-12-26T10:57:51.758Z single 1 plasmate
+plasmate click 131.003   Mismatch: returned 0, expected 834
+plasmate png 310.108   Runtime error: ReferenceError: tick is not defined at <eval>:1
+2026-12-26T10:57:54.983Z single 1 blood
+2026-12-26T10:57:55.898Z single 1 chromium
+2026-12-26T10:57:57.887Z single 1 panda
+panda png 56.837   Colour mismatch at 20,20
+2026-12-26T10:57:58.375Z single 1 firefox
+2026-12-26T10:58:01.528Z single 2 puppeteer
+2026-12-26T10:58:02.850Z single 2 servo
+2026-12-26T10:58:04.358Z single 2 plasmate
+plasmate click 139.398   Mismatch: returned 0, expected 834
+plasmate png 262.321   Runtime error: ReferenceError: tick is not defined at <eval>:1
+2026-12-26T10:58:07.453Z single 2 blood
+2026-12-26T10:58:08.221Z single 2 chromium
+2026-12-26T10:58:09.916Z single 2 panda
+panda png 47.527   Colour mismatch at 20,20
+2026-12-26T10:58:10.453Z single 2 firefox
+2026-12-26T10:58:13.536Z single 2 agent
+2026-12-26T10:58:15.520Z single 2 obscura
+2026-12-26T10:58:16.525Z single 2 brave
+2026-12-26T10:58:19.154Z single 2 webkit
+2026-12-26T10:58:23.980Z single 3 chromium
+2026-12-26T10:58:26.215Z single 3 panda
+panda png 71.1   Colour mismatch at 20,20
+2026-12-26T10:58:26.892Z single 3 firefox
+2026-12-26T10:58:30.473Z single 3 agent
+2026-12-26T10:58:32.290Z single 3 obscura
+2026-12-26T10:58:33.636Z single 3 brave
+2026-12-26T10:58:36.508Z single 3 webkit
+2026-12-26T10:58:40.635Z single 3 puppeteer
+2026-12-26T10:58:42.110Z single 3 servo
+2026-12-26T10:58:43.644Z single 3 plasmate
+plasmate click 152.265   Mismatch: returned 0, expected 834
+plasmate png 287.649   Runtime error: ReferenceError: tick is not defined at <eval>:1
+2026-12-26T10:58:47.089Z single 3 blood
+2026-12-26T10:58:48.019Z single 4 obscura
+2026-12-26T10:58:49.131Z single 4 brave
+2026-12-26T10:58:51.776Z single 4 webkit
+2026-12-26T10:58:56.074Z single 4 puppeteer
+2026-12-26T10:58:57.407Z single 4 servo
+2026-12-26T10:58:58.983Z single 4 plasmate
+plasmate click 138.55   Mismatch: returned 0, expected 834
+plasmate png 245.505   Runtime error: ReferenceError: tick is not defined at <eval>:1
+2026-12-26T10:59:02.033Z single 4 blood
+2026-12-26T10:59:02.810Z single 4 chromium
+2026-12-26T10:59:04.591Z single 4 panda
+panda png 53.031   Colour mismatch at 20,20
+2026-12-26T10:59:05.198Z single 4 firefox
+2026-12-26T10:59:08.433Z single 4 agent
