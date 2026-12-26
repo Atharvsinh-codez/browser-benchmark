@@ -140,3 +140,7 @@ results.csv, .json    Measured timings, pass counts, memory and scores
 report.py, export.mjs Interactive report and both charts
 compare.py, replay.mjs  Side-by-side video and Chromium replay
 ```
+
+## Author
+
+Created by **Atharvsinh Jadav**. Follow [@athrix_codes on X](https://x.com/athrix_codes) for benchmark updates.
