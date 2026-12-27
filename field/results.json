@@ -4,7 +4,7 @@
     "name": "Blood Browser",
     "version": "0.1.5",
     "cohort": "Original",
-    "score": 100.0,
+    "score": 99.98,
     "checks": 100,
     "frames": 4,
     "launch_ms": 116.359,
@@ -27,6 +27,7 @@
     "visual": 20,
     "latency": 20.0,
     "load": 20.0,
+    "uncapped_score": 100.0,
     "rank": 1
   },
   {
@@ -57,6 +58,7 @@
     "visual": 20,
     "latency": 11.7266,
     "load": 16.3209,
+    "uncapped_score": 88.05,
     "rank": 2
   },
   {
@@ -87,6 +89,7 @@
     "visual": 20,
     "latency": 10.9735,
     "load": 16.6572,
+    "uncapped_score": 87.63,
     "rank": 3
   },
   {
@@ -117,6 +120,7 @@
     "visual": 20,
     "latency": 10.811,
     "load": 16.8203,
+    "uncapped_score": 87.63,
     "rank": 3
   },
   {
@@ -147,6 +151,7 @@
     "visual": 20,
     "latency": 10.9997,
     "load": 16.5811,
+    "uncapped_score": 87.58,
     "rank": 5
   },
   {
@@ -177,6 +182,7 @@
     "visual": 20,
     "latency": 12.6269,
     "load": 14.6282,
+    "uncapped_score": 87.26,
     "rank": 6
   },
   {
@@ -207,6 +213,7 @@
     "visual": 20,
     "latency": 10.8658,
     "load": 16.3408,
+    "uncapped_score": 87.21,
     "rank": 7
   },
   {
@@ -237,6 +244,7 @@
     "visual": 20,
     "latency": 10.1831,
     "load": 16.7534,
+    "uncapped_score": 86.94,
     "rank": 8
   },
   {
@@ -267,6 +275,7 @@
     "visual": 20,
     "latency": 10.4824,
     "load": 16.3198,
+    "uncapped_score": 86.8,
     "rank": 9
   },
   {
@@ -297,6 +306,7 @@
     "visual": 20,
     "latency": 10.2899,
     "load": 16.4826,
+    "uncapped_score": 86.77,
     "rank": 10
   },
   {
@@ -327,6 +337,7 @@
     "visual": 20,
     "latency": 10.9213,
     "load": 15.7929,
+    "uncapped_score": 86.71,
     "rank": 11
   },
   {
@@ -357,6 +368,7 @@
     "visual": 20,
     "latency": 10.1604,
     "load": 16.3142,
+    "uncapped_score": 86.47,
     "rank": 12
   },
   {
@@ -387,6 +399,7 @@
     "visual": 20,
     "latency": 10.3268,
     "load": 16.1241,
+    "uncapped_score": 86.45,
     "rank": 13
   },
   {
@@ -417,6 +430,7 @@
     "visual": 20,
     "latency": 10.1578,
     "load": 16.2765,
+    "uncapped_score": 86.43,
     "rank": 14
   },
   {
@@ -447,6 +461,7 @@
     "visual": 20,
     "latency": 9.5896,
     "load": 16.6914,
+    "uncapped_score": 86.28,
     "rank": 15
   },
   {
@@ -477,6 +492,7 @@
     "visual": 20,
     "latency": 12.9564,
     "load": 13.2287,
+    "uncapped_score": 86.19,
     "rank": 16
   },
   {
@@ -507,6 +523,7 @@
     "visual": 20,
     "latency": 9.7682,
     "load": 16.2644,
+    "uncapped_score": 86.03,
     "rank": 17
   },
   {
@@ -537,6 +554,7 @@
     "visual": 20,
     "latency": 11.0406,
     "load": 14.7986,
+    "uncapped_score": 85.84,
     "rank": 18
   },
   {
@@ -567,6 +585,7 @@
     "visual": 20,
     "latency": 10.1648,
     "load": 15.4223,
+    "uncapped_score": 85.59,
     "rank": 19
   },
   {
@@ -597,6 +616,7 @@
     "visual": 20,
     "latency": 10.136,
     "load": 15.4325,
+    "uncapped_score": 85.57,
     "rank": 20
   },
   {
@@ -627,6 +647,7 @@
     "visual": 20,
     "latency": 8.9097,
     "load": 16.2842,
+    "uncapped_score": 85.19,
     "rank": 21
   },
   {
@@ -657,6 +678,7 @@
     "visual": 20,
     "latency": 12.257,
     "load": 12.5294,
+    "uncapped_score": 84.79,
     "rank": 22
   },
   {
@@ -687,6 +709,7 @@
     "visual": 20,
     "latency": 9.4373,
     "load": 15.0919,
+    "uncapped_score": 84.53,
     "rank": 23
   },
   {
@@ -717,6 +740,7 @@
     "visual": 20,
     "latency": 11.5934,
     "load": 12.7222,
+    "uncapped_score": 84.32,
     "rank": 24
   },
   {
@@ -747,6 +771,7 @@
     "visual": 20,
     "latency": 7.3664,
     "load": 16.6615,
+    "uncapped_score": 84.03,
     "rank": 25
   },
   {
@@ -777,6 +802,7 @@
     "visual": 20,
     "latency": 8.8541,
     "load": 14.9076,
+    "uncapped_score": 83.76,
     "rank": 26
   },
   {
@@ -807,6 +833,7 @@
     "visual": 20,
     "latency": 8.7151,
     "load": 14.6714,
+    "uncapped_score": 83.39,
     "rank": 27
   },
   {
@@ -837,6 +864,7 @@
     "visual": 20,
     "latency": 8.3776,
     "load": 14.7324,
+    "uncapped_score": 83.11,
     "rank": 28
   },
   {
@@ -867,6 +895,7 @@
     "visual": 20,
     "latency": 9.0209,
     "load": 13.3637,
+    "uncapped_score": 82.38,
     "rank": 29
   },
   {
@@ -897,6 +926,7 @@
     "visual": 20,
     "latency": 9.6931,
     "load": 12.534,
+    "uncapped_score": 82.23,
     "rank": 30
   },
   {
@@ -927,6 +957,7 @@
     "visual": 20,
     "latency": 7.5572,
     "load": 14.5109,
+    "uncapped_score": 82.07,
     "rank": 31
   },
   {
@@ -957,6 +988,7 @@
     "visual": 20,
     "latency": 7.8144,
     "load": 13.8833,
+    "uncapped_score": 81.7,
     "rank": 32
   },
   {
@@ -987,6 +1019,7 @@
     "visual": 20,
     "latency": 10.7325,
     "load": 10.7385,
+    "uncapped_score": 81.47,
     "rank": 33
   },
   {
@@ -1017,6 +1050,7 @@
     "visual": 20,
     "latency": 7.1931,
     "load": 13.8831,
+    "uncapped_score": 81.08,
     "rank": 34
   },
   {
@@ -1047,6 +1081,7 @@
     "visual": 20,
     "latency": 4.5853,
     "load": 16.0401,
+    "uncapped_score": 80.63,
     "rank": 35
   },
   {
@@ -1077,6 +1112,7 @@
     "visual": 20,
     "latency": 4.5596,
     "load": 15.7653,
+    "uncapped_score": 80.32,
     "rank": 36
   },
   {
@@ -1107,6 +1143,7 @@
     "visual": 20,
     "latency": 8.7033,
     "load": 11.4672,
+    "uncapped_score": 80.17,
     "rank": 37
   },
   {
@@ -1137,6 +1174,7 @@
     "visual": 20,
     "latency": 4.534,
     "load": 15.3527,
+    "uncapped_score": 79.89,
     "rank": 38
   },
   {
@@ -1167,6 +1205,7 @@
     "visual": 20,
     "latency": 7.6804,
     "load": 12.0267,
+    "uncapped_score": 79.71,
     "rank": 39
   },
   {
@@ -1197,6 +1236,7 @@
     "visual": 20,
     "latency": 6.971,
     "load": 12.4358,
+    "uncapped_score": 79.41,
     "rank": 40
   },
   {
@@ -1227,6 +1267,7 @@
     "visual": 20,
     "latency": 7.1401,
     "load": 12.2271,
+    "uncapped_score": 79.37,
     "rank": 41
   },
   {
@@ -1257,6 +1298,7 @@
     "visual": 20,
     "latency": 7.829,
     "load": 10.5766,
+    "uncapped_score": 78.41,
     "rank": 42
   },
   {
@@ -1287,6 +1329,7 @@
     "visual": 20,
     "latency": 8.5372,
     "load": 8.917,
+    "uncapped_score": 77.45,
     "rank": 43
   },
   {
@@ -1317,6 +1360,7 @@
     "visual": 20,
     "latency": 7.3276,
     "load": 9.8635,
+    "uncapped_score": 77.19,
     "rank": 44
   },
   {
@@ -1347,6 +1391,7 @@
     "visual": 20,
     "latency": 8.1935,
     "load": 8.727,
+    "uncapped_score": 76.92,
     "rank": 45
   },
   {
@@ -1377,6 +1422,7 @@
     "visual": 20,
     "latency": 7.8106,
     "load": 7.7988,
+    "uncapped_score": 75.61,
     "rank": 46
   },
   {
@@ -1407,6 +1453,7 @@
     "visual": 0,
     "latency": 19.6567,
     "load": 15.8971,
+    "uncapped_score": 75.55,
     "rank": 47
   },
   {
@@ -1437,6 +1484,7 @@
     "visual": 0,
     "latency": 9.0815,
     "load": 10.145,
+    "uncapped_score": 59.23,
     "rank": 48
   },
   {
@@ -1467,6 +1515,7 @@
     "visual": 0,
     "latency": 4.3854,
     "load": 14.7117,
+    "uncapped_score": 59.1,
     "rank": 49
   },
   {
@@ -1497,6 +1546,7 @@
     "visual": 0,
     "latency": 6.7689,
     "load": 6.6488,
+    "uncapped_score": 53.42,
     "rank": 50
   },
   {
@@ -1527,6 +1577,7 @@
     "visual": 0,
     "latency": 0,
     "load": 0,
+    "uncapped_score": 11.2,
     "rank": 51
   }
 ]

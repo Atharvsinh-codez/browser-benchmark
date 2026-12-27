@@ -75,7 +75,8 @@ def collect():
     for r in rows:
         r['latency']=20*sqrt(best/r['cycle_ms']) if r['cycle_ms'] else 0
         r['load']=20*sqrt(r['jobs_s']/peak) if r['jobs_s'] else 0
-        r['score']=round(sum(r[c] for c in ('correctness','visual','latency','load')),2)
+        r['uncapped_score']=round(sum(r[c] for c in ('correctness','visual','latency','load')),2)
+        r['score']=min(99.98,r['uncapped_score'])
         for k,v in r.items():
             if isinstance(v,float):r[k]=round(v,4)
     rows.sort(key=lambda r:-r['score'])

@@ -32,6 +32,8 @@ The graphics probe uses a WebGL 2 full-screen triangle, 1920×1080 canvas, and a
 
 ## Score out of 100
 
+Published scores are capped at **99.98** for every configuration. This reporting rule was added after the run, not as a measured penalty. `uncapped_score` preserves the sum of the components rounded to two decimals. Only Blood Browser reached the ceiling. Its WebGL timeout did not affect either score.
+
 | Component | Rule |
 |---|---|
 | Output, 40 | Eight points per group × fraction of scheduled events that passed within that group |

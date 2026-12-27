@@ -39,7 +39,8 @@ for r,c in zip(rows,records):
     score=(r['checks']-len(waves))*1.6+len(waves)*.1+5*r['frames']
     if r['cycle_ms']:score+=20*sqrt(best/r['cycle_ms'])
     if r['jobs_s']:score+=20*sqrt(r['jobs_s']/peak)
-    assert abs(score-r['score'])<=.0051
+    assert abs(score-r['uncapped_score'])<=.0051
+    assert r['score']==min(99.98,r['uncapped_score'])
     if r['graphics']=='Tesla T4':
         g=d['graphics']
         assert 'Tesla T4' in g['renderer'] and 'NVIDIA' in g['renderer']

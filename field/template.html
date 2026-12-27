@@ -56,7 +56,7 @@ select,input{border:1px solid var(--border-3);color:var(--text);background:var(-
 </section>
 <section id="ranking">
 <h2>Full results</h2>
-<p class="intro">Choose a view, sort by any column or search by name. Select a name to inspect its capture and score. A dash means there was no complete, validated measurement. Equal scores share a rank.</p>
+<p class="intro">Published scores are capped at 99.98 for all configurations. The Points view shows uncapped totals. Select a name to inspect its capture and score. A dash means there was no complete, validated measurement. Equal scores share a rank.</p>
 <div class="tools">
 <div class="tabs" id="views" aria-label="Table view"></div>
 <input type="search" placeholder="Find a browser" aria-label="Find a browser" id="search">
@@ -86,7 +86,7 @@ const views={
   Latency:[['name','Configuration'],['books_ms','Catalog ms'],['dom_ms','12k rows ms'],['api_ms','API ms'],['click_ms','Sort ms'],['launch_ms','Ready ms']],
   Load:[['name','Configuration'],['jobs','Jobs /320'],['jobs_s','Jobs/s'],['wave_p95_ms','Wave p95 ms'],['checks','Checks /100']],
   WebGL:[['name','Configuration'],['graphics','Renderer class'],['draw_ms','Draw ms'],['pixel_checks','Checks /25'],['unique_samples','Unique /25'],['device_mib','Device MiB']],
-  Points:[['name','Configuration'],['correctness','Output /40'],['visual','Frames /20'],['latency','Cycle /20'],['load','Load /20'],['score','Total /100']]
+  Points:[['name','Configuration'],['correctness','Output /40'],['visual','Frames /20'],['latency','Cycle /20'],['load','Load /20'],['uncapped_score','Uncapped /100']]
 }
 const notes={Overall:'Ranks are fixed to the full field. Score excludes graphics.',Latency:'Medians in milliseconds, except ready time, which was measured once from launch.',Load:'Jobs/s uses only timed four-job waves. The 95th percentile uses the nearest rank.',WebGL:'Device MiB is a host-wide NVIDIA memory snapshot after the test, not a browser allocation. Rendering times include readback.',Points:'Small discrepancies are from rounding individual components.'}
 let current=rows.find(r=>r.key==='blood'),step=0,view='Overall',sort='rank',dir=1
@@ -126,7 +126,7 @@ function sample(){
   const r=current,pic=photos[r.key][step]
   $('steps').innerHTML=[1,2,3,4].map((n,i)=>btn('Frame '+n,i===step)).join('')
   $('sample').innerHTML=pic?`<img alt="${r.name} dashboard sample ${step+1}" src="data:image/webp;base64,${pic}"><p class="intro">Sample ${step+1} from the test, cropped to the dashboard.</p>`:`<p>No verified capture for ${r.name} at sample ${step+1}.</p>`
-  $('summary').innerHTML=`<h3>${r.name} ranked ${r.rank} of 51</h3><p>Build ${r.version}. ${r.checks}/100 data checks and ${r.frames}/4 frames passed.</p><p><strong>${r.score.toFixed(2)} points</strong>: ${fmt(r.correctness)} for output, ${r.visual} for frames, ${fmt(r.latency)} for cycle time and ${fmt(r.load)} for load.</p><p>${r.graphics}${r.draw_ms?' at '+fmt(r.draw_ms,3)+' ms per draw':''}. ${r.renderer||r.outcome||''}</p>`
+  $('summary').innerHTML=`<h3>${r.name} ranked ${r.rank} of 51</h3><p>Build ${r.version}. ${r.checks}/100 data checks and ${r.frames}/4 frames passed.</p><p><strong>${r.score.toFixed(2)} points</strong>${r.score<r.uncapped_score?" (capped at 99.98)":""}: ${fmt(r.correctness)} for output, ${r.visual} for frames, ${fmt(r.latency)} for cycle time and ${fmt(r.load)} for load.</p><p>${r.graphics}${r.draw_ms?' at '+fmt(r.draw_ms,3)+' ms per draw':''}. ${r.renderer||r.outcome||''}</p>`
 }
 function select(key,scroll=false){
   current=rows.find(r=>r.key===key);$('pick').value=key
@@ -137,7 +137,7 @@ $('legend').innerHTML=Object.entries(groups).map(([n,c])=>`<span><i class="dot" 
 $('pick').innerHTML=[...rows].sort((a,b)=>a.name.localeCompare(b.name)).map(r=>`<option value="${r.key}">${r.name}</option>`).join('')
 $('pick').onchange=e=>select(e.target.value)
 $('steps').onclick=e=>{if(e.target.tagName==='BUTTON'){step=Number(e.target.textContent.at(-1))-1;sample()}}
-$('views').onclick=e=>{if(e.target.tagName==='BUTTON'){view=e.target.textContent;sort=({Overall:'rank',Latency:'dom_ms',Load:'jobs_s',WebGL:'draw_ms',Points:'score'})[view];dir=['jobs_s','score'].includes(sort)?-1:1;table()}}
+$('views').onclick=e=>{if(e.target.tagName==='BUTTON'){view=e.target.textContent;sort=({Overall:'rank',Latency:'dom_ms',Load:'jobs_s',WebGL:'draw_ms',Points:'uncapped_score'})[view];dir=['jobs_s','uncapped_score'].includes(sort)?-1:1;table()}}
 $('chart').onclick=e=>{if(e.target.dataset.row)select(e.target.dataset.row)}
 $('chart').onkeydown=e=>{if(['Enter',' '].includes(e.key)&&e.target.dataset.row){e.preventDefault();select(e.target.dataset.row)}}
 $('list').onclick=e=>{if(e.target.dataset.row)select(e.target.dataset.row,true)}

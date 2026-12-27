@@ -2,7 +2,7 @@
 
 By [Atharvsinh Jadav](https://x.com/athrix_codes) · 27 December 2026
 
-**Blood Browser won the scraping and capture benchmark (100.00/100), but timed out on the separate WebGL test.** It had the fastest four-task cycle (159.9 ms) and the highest throughput (340.3 jobs/s). The ego-browser SDK on Chrome led the 12,000-row extraction (52.2 ms).
+**Blood Browser won the scraping and capture benchmark (99.98/100), but timed out on the separate WebGL test.** It had the fastest four-task cycle (159.9 ms) and the highest throughput (340.3 jobs/s). The ego-browser SDK on Chrome led the 12,000-row extraction (52.2 ms).
 
 [Download the interactive report](https://raw.githubusercontent.com/Atharvsinh-codez/browser-benchmark/browser-field-test-51/field/browser-benchmark.html) · [CSV](results.csv) · [Raw measurements](raw/) · [Capture replay](captures.mp4) · [Method and setup](METHODS.md)
 
@@ -22,7 +22,9 @@ The score rewards correct output (40), verified frames (20), cycle time (20) and
 
 ## Blood and the requested additions
 
-Blood Browser ranked **1** with **100.00** points. The replay shows four real captures per setup when verified; missing captures are marked, never reconstructed. A separate [Chrome screen recording](chrome-t4.mp4) shows the workload and the normally offscreen shader with extra pauses, outside scoring.
+Blood Browser ranked **1** with **99.98** points. Published scores are capped at 99.98 for every configuration. Only Blood reached the cap. The [CSV](results.csv) preserves the uncapped totals.
+
+The replay shows four real captures per setup when verified; missing captures are marked, never reconstructed. A separate [Chrome screen recording](chrome-t4.mp4) shows the workload and the normally offscreen shader with extra pauses, outside scoring.
 
 ![Blood, Kitesurf, Moli, Ladybird, ego-browser and Chrome](dashboard.png)
 
@@ -34,7 +36,7 @@ Lower milliseconds and higher jobs/s are better. A dash means a missing or inval
 
 | Rank | Setup | Score | Cycle ms | 12k ms | Jobs/s | Frames | WebGL 2 | Draw ms |
 |---:|---|---:|---:|---:|---:|---:|---|---:|
-| 1 | [Blood Browser](raw/blood/metrics.json) | 100.00 | 159.88 | 69.31 | 340.27 | 4/4 | Timeout | — |
+| 1 | [Blood Browser](raw/blood/metrics.json) | 99.98 | 159.88 | 69.31 | 340.27 | 4/4 | Timeout | — |
 | 2 | [Camoucat](raw/camoucat/metrics.json) | 88.05 | 465.05 | 69.79 | 226.60 | 4/4 | Software | 28.75 |
 | 3 | [Thorium](raw/thorium/metrics.json) | 87.63 | 531.07 | 69.13 | 236.03 | 4/4 | Tesla T4 | 5.35 |
 | 3 | [Alacrium](raw/alacrium/metrics.json) | 87.63 | 547.15 | 64.60 | 240.68 | 4/4 | Tesla T4 | 5.44 |

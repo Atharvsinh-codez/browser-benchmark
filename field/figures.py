@@ -52,7 +52,7 @@ def scatter():
     text(left,300,'Score / 100',24,muted,'Medium')
     text(1250,1238,'12,000 rows in milliseconds  (log scale, lower is better)',29,ink,'Medium','mm')
     text(84,1310,'Atharvsinh Jadav',24,muted,'Medium')
-    text(2310,1310,f'{len(series)} of 51 completed all five extractions. Dotted line: Pareto frontier. WebGL is not part of the score.',24,muted,anchor='rm')
+    text(2310,1310,f'{len(series)} of 51 completed all five extractions. Dotted line: Pareto frontier. Scores capped at 99.98. WebGL excluded.',24,muted,anchor='rm')
     pts={r['key']:(X(r['dom_ms']),Y(r['score'])) for r in series}
     frontier=[]
     for r in sorted(series,key=lambda a:(a['dom_ms'],-a['score'])):
@@ -66,7 +66,7 @@ def scatter():
     for k in dict.fromkeys(priority+frontier+[r['key'] for r in series[:5]]+['zen','falkon','palemoon','ghostery','epiphany','camoucat']):
         if k not in pts:continue
         x,y=pts[k];row=lookup[k]
-        s=f"{row['name']} ({row['score']:.1f})"
+        s=f"{row['name']} ({row['score']:.2f})"
         w=font(25,'Medium').getlength(s)+14
         if k=='blood':
             text(x+30,y,s,25,hot,'Medium')

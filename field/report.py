@@ -82,7 +82,9 @@ The score rewards correct output (40), verified frames (20), cycle time (20) and
 
 ## Blood and the requested additions
 
-Blood Browser ranked **{blood['rank']}** with **{blood['score']:.2f}** points. The replay shows four real captures per setup when verified; missing captures are marked, never reconstructed. A separate [Chrome screen recording](chrome-t4.mp4) shows the workload and the normally offscreen shader with extra pauses, outside scoring.
+Blood Browser ranked **{blood['rank']}** with **{blood['score']:.2f}** points. Published scores are capped at 99.98 for every configuration. Only Blood reached the cap. The [CSV](results.csv) preserves the uncapped totals.
+
+The replay shows four real captures per setup when verified; missing captures are marked, never reconstructed. A separate [Chrome screen recording](chrome-t4.mp4) shows the workload and the normally offscreen shader with extra pauses, outside scoring.
 
 ![Blood, Kitesurf, Moli, Ladybird, ego-browser and Chrome](dashboard.png)
 
