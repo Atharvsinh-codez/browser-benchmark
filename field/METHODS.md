@@ -75,6 +75,7 @@ To regenerate the published tables and graphics from the frozen raw data, run:
 ```sh
 python3 field/analyze.py
 python3 field/figures.py
+python3 field/posters.py
 python3 field/report.py
 python3 field/validate.py
 ```

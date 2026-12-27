@@ -2,6 +2,8 @@
 
 **New: [51 configurations on a Tesla T4](field/README.md)** — the 11 below plus 40 additions, with separate WebGL validation, raw measurements and capture replays. The original four-CPU study follows unchanged.
 
+**8K charts:** [All 51 scores](field/all-51-scores-8k.png) · [Score vs. extraction time](field/score-vs-runtime-8k.png)
+
 Eleven open-source browsers and automation setups, six tasks, 27,095 verified load-test jobs. Each ran on the same four-CPU machine against the same local pages.
 
 **Blood Browser won the mixed workload. Lightpanda was fastest at scraping.** It extracted 12,000 rows in 250 ms, about half Blood’s time, but left the chart out of every dashboard screenshot.

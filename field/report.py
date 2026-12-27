@@ -64,7 +64,9 @@ By [Atharvsinh Jadav](https://x.com/athrix_codes) · 27 December 2026
 
 **{leader['name']} won the scraping and capture benchmark ({leader['score']:.2f}/100), but timed out on the separate WebGL test.** It had the fastest four-task cycle ({speed['cycle_ms']:.1f} ms) and the highest throughput ({load['jobs_s']:.1f} jobs/s). The {dom['name']} on Chrome led the 12,000-row extraction ({dom['dom_ms']:.1f} ms).
 
-[Download the interactive report](https://raw.githubusercontent.com/Atharvsinh-codez/browser-benchmark/browser-field-test-51/field/browser-benchmark.html) · [CSV](results.csv) · [Raw measurements](raw/) · [Capture replay](captures.mp4) · [Method and setup](METHODS.md)
+[Download the interactive report](https://raw.githubusercontent.com/Atharvsinh-codez/browser-benchmark/main/field/browser-benchmark.html) · [CSV](results.csv) · [Raw measurements](raw/) · [Capture replay](captures.mp4) · [Method and setup](METHODS.md)
+
+**8K charts:** [All 51 scores](all-51-scores-8k.png) · [Score vs. extraction time](score-vs-runtime-8k.png)
 
 ![Combined score versus verified extraction time](score-vs-runtime.png)
 
