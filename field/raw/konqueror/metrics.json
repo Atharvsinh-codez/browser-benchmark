@@ -1,0 +1,739 @@
+{
+  "key": "konqueror",
+  "rounds": 5,
+  "waves": 16,
+  "started": "2026-12-27T06:40:58.286Z",
+  "events": [
+    {
+      "task": "books",
+      "r": 0,
+      "ms": 87.394,
+      "ok": true
+    },
+    {
+      "task": "dom",
+      "r": 0,
+      "ms": 128.047,
+      "ok": true,
+      "memory": {
+        "mib": 1827.523,
+        "count": 5,
+        "missing": 0
+      }
+    },
+    {
+      "task": "api",
+      "r": 0,
+      "ms": 1023.028,
+      "ok": true
+    },
+    {
+      "task": "click",
+      "r": 0,
+      "ms": 133.17,
+      "ok": true
+    },
+    {
+      "task": "batch",
+      "r": 0,
+      "w": 0,
+      "ms": 121.401,
+      "ok": true
+    },
+    {
+      "task": "batch",
+      "r": 0,
+      "w": 1,
+      "ms": 42.481,
+      "ok": true
+    },
+    {
+      "task": "batch",
+      "r": 0,
+      "w": 2,
+      "ms": 24.756,
+      "ok": true
+    },
+    {
+      "task": "batch",
+      "r": 0,
+      "w": 3,
+      "ms": 26.018,
+      "ok": true
+    },
+    {
+      "task": "batch",
+      "r": 0,
+      "w": 4,
+      "ms": 26.833,
+      "ok": true
+    },
+    {
+      "task": "batch",
+      "r": 0,
+      "w": 5,
+      "ms": 28.811,
+      "ok": true
+    },
+    {
+      "task": "batch",
+      "r": 0,
+      "w": 6,
+      "ms": 28.095,
+      "ok": true
+    },
+    {
+      "task": "batch",
+      "r": 0,
+      "w": 7,
+      "ms": 25.895,
+      "ok": true
+    },
+    {
+      "task": "batch",
+      "r": 0,
+      "w": 8,
+      "ms": 22.302,
+      "ok": true
+    },
+    {
+      "task": "batch",
+      "r": 0,
+      "w": 9,
+      "ms": 27.608,
+      "ok": true
+    },
+    {
+      "task": "batch",
+      "r": 0,
+      "w": 10,
+      "ms": 54.452,
+      "ok": true
+    },
+    {
+      "task": "batch",
+      "r": 0,
+      "w": 11,
+      "ms": 20.944,
+      "ok": true
+    },
+    {
+      "task": "batch",
+      "r": 0,
+      "w": 12,
+      "ms": 22.62,
+      "ok": true
+    },
+    {
+      "task": "batch",
+      "r": 0,
+      "w": 13,
+      "ms": 26.757,
+      "ok": true
+    },
+    {
+      "task": "batch",
+      "r": 0,
+      "w": 14,
+      "ms": 26.228,
+      "ok": true
+    },
+    {
+      "task": "batch",
+      "r": 0,
+      "w": 15,
+      "ms": 22.853,
+      "ok": true
+    },
+    {
+      "task": "books",
+      "r": 1,
+      "ms": 77.819,
+      "ok": true
+    },
+    {
+      "task": "dom",
+      "r": 1,
+      "ms": 111.398,
+      "ok": true
+    },
+    {
+      "task": "api",
+      "r": 1,
+      "ms": 877.338,
+      "ok": true
+    },
+    {
+      "task": "click",
+      "r": 1,
+      "ms": 98.586,
+      "ok": true
+    },
+    {
+      "task": "batch",
+      "r": 1,
+      "w": 0,
+      "ms": 79.501,
+      "ok": true
+    },
+    {
+      "task": "batch",
+      "r": 1,
+      "w": 1,
+      "ms": 28.215,
+      "ok": true
+    },
+    {
+      "task": "batch",
+      "r": 1,
+      "w": 2,
+      "ms": 26.652,
+      "ok": true
+    },
+    {
+      "task": "batch",
+      "r": 1,
+      "w": 3,
+      "ms": 29.695,
+      "ok": true
+    },
+    {
+      "task": "batch",
+      "r": 1,
+      "w": 4,
+      "ms": 29.037,
+      "ok": true
+    },
+    {
+      "task": "batch",
+      "r": 1,
+      "w": 5,
+      "ms": 24.964,
+      "ok": true
+    },
+    {
+      "task": "batch",
+      "r": 1,
+      "w": 6,
+      "ms": 34.348,
+      "ok": true
+    },
+    {
+      "task": "batch",
+      "r": 1,
+      "w": 7,
+      "ms": 29.069,
+      "ok": true
+    },
+    {
+      "task": "batch",
+      "r": 1,
+      "w": 8,
+      "ms": 24.334,
+      "ok": true
+    },
+    {
+      "task": "batch",
+      "r": 1,
+      "w": 9,
+      "ms": 26.537,
+      "ok": true
+    },
+    {
+      "task": "batch",
+      "r": 1,
+      "w": 10,
+      "ms": 31.57,
+      "ok": true
+    },
+    {
+      "task": "batch",
+      "r": 1,
+      "w": 11,
+      "ms": 28.209,
+      "ok": true
+    },
+    {
+      "task": "batch",
+      "r": 1,
+      "w": 12,
+      "ms": 25.397,
+      "ok": true
+    },
+    {
+      "task": "batch",
+      "r": 1,
+      "w": 13,
+      "ms": 31.431,
+      "ok": true
+    },
+    {
+      "task": "batch",
+      "r": 1,
+      "w": 14,
+      "ms": 30.097,
+      "ok": true
+    },
+    {
+      "task": "batch",
+      "r": 1,
+      "w": 15,
+      "ms": 24.871,
+      "ok": true
+    },
+    {
+      "task": "books",
+      "r": 2,
+      "ms": 78.368,
+      "ok": true
+    },
+    {
+      "task": "dom",
+      "r": 2,
+      "ms": 103.116,
+      "ok": true
+    },
+    {
+      "task": "api",
+      "r": 2,
+      "ms": 1169.44,
+      "ok": true
+    },
+    {
+      "task": "click",
+      "r": 2,
+      "ms": 128.547,
+      "ok": true
+    },
+    {
+      "task": "batch",
+      "r": 2,
+      "w": 0,
+      "ms": 75.555,
+      "ok": true
+    },
+    {
+      "task": "batch",
+      "r": 2,
+      "w": 1,
+      "ms": 22.61,
+      "ok": true
+    },
+    {
+      "task": "batch",
+      "r": 2,
+      "w": 2,
+      "ms": 25.14,
+      "ok": true
+    },
+    {
+      "task": "batch",
+      "r": 2,
+      "w": 3,
+      "ms": 26.288,
+      "ok": true
+    },
+    {
+      "task": "batch",
+      "r": 2,
+      "w": 4,
+      "ms": 24.27,
+      "ok": true
+    },
+    {
+      "task": "batch",
+      "r": 2,
+      "w": 5,
+      "ms": 21.622,
+      "ok": true
+    },
+    {
+      "task": "batch",
+      "r": 2,
+      "w": 6,
+      "ms": 32.709,
+      "ok": true
+    },
+    {
+      "task": "batch",
+      "r": 2,
+      "w": 7,
+      "ms": 27.464,
+      "ok": true
+    },
+    {
+      "task": "batch",
+      "r": 2,
+      "w": 8,
+      "ms": 22.442,
+      "ok": true
+    },
+    {
+      "task": "batch",
+      "r": 2,
+      "w": 9,
+      "ms": 21.272,
+      "ok": true
+    },
+    {
+      "task": "batch",
+      "r": 2,
+      "w": 10,
+      "ms": 25.203,
+      "ok": true
+    },
+    {
+      "task": "batch",
+      "r": 2,
+      "w": 11,
+      "ms": 26.996,
+      "ok": true
+    },
+    {
+      "task": "batch",
+      "r": 2,
+      "w": 12,
+      "ms": 22.262,
+      "ok": true
+    },
+    {
+      "task": "batch",
+      "r": 2,
+      "w": 13,
+      "ms": 21.259,
+      "ok": true
+    },
+    {
+      "task": "batch",
+      "r": 2,
+      "w": 14,
+      "ms": 25.772,
+      "ok": true
+    },
+    {
+      "task": "batch",
+      "r": 2,
+      "w": 15,
+      "ms": 28,
+      "ok": true
+    },
+    {
+      "task": "books",
+      "r": 3,
+      "ms": 79.196,
+      "ok": true
+    },
+    {
+      "task": "dom",
+      "r": 3,
+      "ms": 89.261,
+      "ok": true
+    },
+    {
+      "task": "api",
+      "r": 3,
+      "ms": 858.317,
+      "ok": true
+    },
+    {
+      "task": "click",
+      "r": 3,
+      "ms": 107.778,
+      "ok": true
+    },
+    {
+      "task": "batch",
+      "r": 3,
+      "w": 0,
+      "ms": 80.233,
+      "ok": true
+    },
+    {
+      "task": "batch",
+      "r": 3,
+      "w": 1,
+      "ms": 23.643,
+      "ok": true
+    },
+    {
+      "task": "batch",
+      "r": 3,
+      "w": 2,
+      "ms": 29.81,
+      "ok": true
+    },
+    {
+      "task": "batch",
+      "r": 3,
+      "w": 3,
+      "ms": 29.625,
+      "ok": true
+    },
+    {
+      "task": "batch",
+      "r": 3,
+      "w": 4,
+      "ms": 22.325,
+      "ok": true
+    },
+    {
+      "task": "batch",
+      "r": 3,
+      "w": 5,
+      "ms": 23.55,
+      "ok": true
+    },
+    {
+      "task": "batch",
+      "r": 3,
+      "w": 6,
+      "ms": 32.742,
+      "ok": true
+    },
+    {
+      "task": "batch",
+      "r": 3,
+      "w": 7,
+      "ms": 26.652,
+      "ok": true
+    },
+    {
+      "task": "batch",
+      "r": 3,
+      "w": 8,
+      "ms": 24.621,
+      "ok": true
+    },
+    {
+      "task": "batch",
+      "r": 3,
+      "w": 9,
+      "ms": 29.382,
+      "ok": true
+    },
+    {
+      "task": "batch",
+      "r": 3,
+      "w": 10,
+      "ms": 27.839,
+      "ok": true
+    },
+    {
+      "task": "batch",
+      "r": 3,
+      "w": 11,
+      "ms": 27.708,
+      "ok": true
+    },
+    {
+      "task": "batch",
+      "r": 3,
+      "w": 12,
+      "ms": 58.299,
+      "ok": true
+    },
+    {
+      "task": "batch",
+      "r": 3,
+      "w": 13,
+      "ms": 40.252,
+      "ok": true
+    },
+    {
+      "task": "batch",
+      "r": 3,
+      "w": 14,
+      "ms": 54.721,
+      "ok": true
+    },
+    {
+      "task": "batch",
+      "r": 3,
+      "w": 15,
+      "ms": 59.997,
+      "ok": true
+    },
+    {
+      "task": "books",
+      "r": 4,
+      "ms": 168.282,
+      "ok": true
+    },
+    {
+      "task": "dom",
+      "r": 4,
+      "ms": 96.313,
+      "ok": true
+    },
+    {
+      "task": "api",
+      "r": 4,
+      "ms": 895.087,
+      "ok": true
+    },
+    {
+      "task": "click",
+      "r": 4,
+      "ms": 94.71,
+      "ok": true
+    },
+    {
+      "task": "batch",
+      "r": 4,
+      "w": 0,
+      "ms": 65.248,
+      "ok": true
+    },
+    {
+      "task": "batch",
+      "r": 4,
+      "w": 1,
+      "ms": 25.233,
+      "ok": true
+    },
+    {
+      "task": "batch",
+      "r": 4,
+      "w": 2,
+      "ms": 21.775,
+      "ok": true
+    },
+    {
+      "task": "batch",
+      "r": 4,
+      "w": 3,
+      "ms": 22.401,
+      "ok": true
+    },
+    {
+      "task": "batch",
+      "r": 4,
+      "w": 4,
+      "ms": 26.391,
+      "ok": true
+    },
+    {
+      "task": "batch",
+      "r": 4,
+      "w": 5,
+      "ms": 26.504,
+      "ok": true
+    },
+    {
+      "task": "batch",
+      "r": 4,
+      "w": 6,
+      "ms": 21.334,
+      "ok": true
+    },
+    {
+      "task": "batch",
+      "r": 4,
+      "w": 7,
+      "ms": 23.874,
+      "ok": true
+    },
+    {
+      "task": "batch",
+      "r": 4,
+      "w": 8,
+      "ms": 25.284,
+      "ok": true
+    },
+    {
+      "task": "batch",
+      "r": 4,
+      "w": 9,
+      "ms": 25.599,
+      "ok": true
+    },
+    {
+      "task": "batch",
+      "r": 4,
+      "w": 10,
+      "ms": 21.754,
+      "ok": true
+    },
+    {
+      "task": "batch",
+      "r": 4,
+      "w": 11,
+      "ms": 21.405,
+      "ok": true
+    },
+    {
+      "task": "batch",
+      "r": 4,
+      "w": 12,
+      "ms": 25.964,
+      "ok": true
+    },
+    {
+      "task": "batch",
+      "r": 4,
+      "w": 13,
+      "ms": 26.647,
+      "ok": true
+    },
+    {
+      "task": "batch",
+      "r": 4,
+      "w": 14,
+      "ms": 22.347,
+      "ok": true
+    },
+    {
+      "task": "batch",
+      "r": 4,
+      "w": 15,
+      "ms": 22.126,
+      "ok": true
+    }
+  ],
+  "frames": [
+    {
+      "t": 0,
+      "captureMs": 178.867,
+      "ok": true
+    },
+    {
+      "t": 1,
+      "captureMs": 172.344,
+      "ok": true
+    },
+    {
+      "t": 2,
+      "captureMs": 181.514,
+      "ok": true
+    },
+    {
+      "t": 3,
+      "captureMs": 167.368,
+      "ok": true
+    }
+  ],
+  "requests": {
+    "catalog": 25,
+    "rows": 5,
+    "api": 120,
+    "lot": 320
+  },
+  "launchMs": 1813.417,
+  "viewport": [
+    100,
+    30
+  ],
+  "beforeGL": {
+    "mib": 0,
+    "busy": 0
+  },
+  "graphics": {
+    "error": "No WebGL 2 context"
+  },
+  "graphicsElapsed": 64.86,
+  "afterGL": {
+    "mib": 0,
+    "busy": 0
+  },
+  "elapsed": 13210.061
+}

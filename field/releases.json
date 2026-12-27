@@ -1,0 +1,235 @@
+{
+  "brave": {
+    "url": "https://github.com/brave/brave-browser/releases/download/v1.101.68/brave-browser_1.101.68_amd64.deb",
+    "version": "1.101.68",
+    "sha256": "b42cd44a50005c4bae9779ce6376051336722da3de0672fb5260d9c472a0cb25"
+  },
+  "obscura": {
+    "url": "https://github.com/h4ckf0r0day/obscura/releases/download/v0.2.9/obscura-x86_64-linux.tar.gz",
+    "version": "0.2.9",
+    "sha256": "c96b3997f6a9993b113d3f680d4c0799583dace51bc6329803b34d9ec9c71b25"
+  },
+  "servo": {
+    "url": "https://github.com/servo/servo/releases/download/v0.9.0/servo-x86_64-linux-gnu.tar.gz",
+    "version": "0.9.0",
+    "sha256": "c4426acafa27794883e852bda70a68abf04e26dbe1ffe8d8099571bba3bac9ab"
+  },
+  "plasmate": {
+    "url": "https://github.com/plasmate-labs/plasmate/releases/download/v0.5.1/plasmate-x86_64-linux",
+    "version": "0.5.1",
+    "sha256": "4ba2feca669ffec5a895f4fd0fbb505be4d02ac355d9f4e69a3e8716237c61a8"
+  },
+  "moli": {
+    "url": "https://github.com/lexmount/moli/releases/download/v1.1.36/moli-x86_64-unknown-linux-gnu.tar.gz",
+    "version": "1.1.36",
+    "sha256": "3bdd6a56f6f2a3c26c96efc4e3abfa2603ea8b48e51f732f20cd4ae564045efa"
+  },
+  "lady": {
+    "url": "https://download.ladybird.org/linux/2026.52.0/ladybird-2026.52.0-Linux-x86_64.AppImage",
+    "version": "2026.52.0",
+    "sha256": "c0ed8535a8fac64326ac41741c7bc0f848fcc9c21369a5936ffe643452912ce8"
+  },
+  "zen": {
+    "url": "https://github.com/zen-browser/desktop/releases/download/1.28b/zen.linux-x86_64.tar.xz",
+    "version": "1.28b",
+    "sha256": "40c8bf8ca5027dec36fdaaacf455b773d1957685e8b5c620f2f5c3e15c596da4"
+  },
+  "edge": {
+    "version": "159.0.4402.72-1",
+    "url": "https://packages.microsoft.com/repos/edge/pool/main/m/microsoft-edge-stable/microsoft-edge-stable_159.0.4402.72-1_amd64.deb",
+    "sha256": "1cb6ff43d6bb9cb388353a1bc905a04c758bcb22a82aae6e7f1cef5ed8e159ea",
+    "executable": "opt/microsoft/msedge/msedge",
+    "args": []
+  },
+  "yandex": {
+    "version": "26.12.1.2530-1",
+    "url": "https://repo.yandex.ru/yandex-browser/deb/pool/main/y/yandex-browser-stable/yandex-browser-stable_26.12.1.2530-1_amd64.deb",
+    "sha256": "224f0af420ba6133489c1f4b4708cfca4840409e5f7cd7aa42018002b6abc60e",
+    "executable": "opt/yandex/browser/yandex_browser",
+    "args": []
+  },
+  "gx": {
+    "version": "142.0.6098.68",
+    "url": "https://deb.opera.com/opera-stable/pool/non-free/o/opera-gx-stable/opera-gx-stable_142.0.6098.68_amd64.deb",
+    "sha256": "6ea1dfe7d1a7fe5ba0d3a5ae519c893dde5a651e923928c3cba074787e9212e0"
+  },
+  "opera": {
+    "version": "142.0.6098.63",
+    "url": "https://deb.opera.com/opera-stable/pool/non-free/o/opera-stable/opera-stable_142.0.6098.63_amd64.deb",
+    "sha256": "6bfeb9d6a7b68867c4ba3aeea731f94d8dd6cea691c35ff61063e143c2c11927",
+    "executable": "usr/lib/x86_64-linux-gnu/opera-stable/opera",
+    "args": []
+  },
+  "vivaldi": {
+    "version": "8.3.4191.64-1",
+    "url": "https://repo.vivaldi.com/archive/deb/pool/main/vivaldi-stable_8.3.4191.64-1_amd64.deb",
+    "sha256": "850289c2fa3c353207f3ff4effcb88de7cde4e3134c329d2adcd1c2546d9b1a3",
+    "executable": "opt/vivaldi/vivaldi-bin",
+    "args": [
+      "--disable-vivaldi"
+    ]
+  },
+  "Mercury": {
+    "url": "https://github.com/Alex313031/Mercury/releases/download/v.129.0.2/mercury-browser_129.0.2_AVX2.deb",
+    "version": "v.129.0.2",
+    "sha256": "5be9cadb44466b6b63b73393443af064b5a0340a8f1bef88420f3c053582ac2d"
+  },
+  "helium-linux": {
+    "url": "https://github.com/imputnet/helium-linux/releases/download/0.23.4.1/helium-bin_0.23.4.1-1_amd64.deb",
+    "version": "0.23.4.1",
+    "sha256": "ef912320c6db0b86cdf8911051295872093f9dd3875edcce5c8b93799c95da4d"
+  },
+  "floorp": {
+    "url": "https://github.com/Floorp-Projects/Floorp/releases/download/v12.21.6/floorp-12.21.6.deb",
+    "version": "v12.21.6",
+    "sha256": "fd127c7b7dbdfac7d48bdcd13e69cea25ba6e9788cf2ebd65a9dbd9493e8e645"
+  },
+  "whale": {
+    "version": "5.41.429.7-1",
+    "url": "https://repo.whale.naver.com/stable/deb/pool/main/n/naver-whale-stable/naver-whale-stable_5.41.429.7-1_amd64.deb",
+    "sha256": "384f334e022a8096b31961f8404e23afbcb941c27ec9102e514282af545556de",
+    "executable": "opt/naver/whale/whale",
+    "args": []
+  },
+  "ungoogled": {
+    "version": "159.0.8154.112-1",
+    "url": "https://github.com/ungoogled-software/ungoogled-chromium-portablelinux/releases/download/159.0.8154.112-1/ungoogled-chromium-159.0.8154.112-1-x86_64_linux.tar.xz",
+    "sha256": "d80a20197637712e6d93d28803e7dc24fff72e567571284d6c6c5a5f3bceff1c",
+    "executable": "ungoogled-chromium-159.0.8154.112-1-x86_64_linux/chrome",
+    "args": []
+  },
+  "cromite": {
+    "version": "v153.0.8010.37-11507ac1061b5ea227806f5e84db5a57df6ccf6a",
+    "url": "https://github.com/uazo/cromite/releases/download/v153.0.8010.37-11507ac1061b5ea227806f5e84db5a57df6ccf6a/chrome-lin64.tar.gz",
+    "sha256": "6fe67a4a75a3a5013cc470a3061606c44dc148531c42d8c56317ef0c7f8340cf",
+    "executable": "chrome-lin/chrome",
+    "args": []
+  },
+  "iron": {
+    "version": "159.0.8350-0",
+    "url": "https://www.srware.net/downloads/iron64.deb",
+    "sha256": "85309b573a458cddb9741263441367b08d8264d88e2b4a329bc27d10849f8eaf",
+    "executable": "usr/share/iron/chrome",
+    "args": []
+  },
+  "thorium": {
+    "version": "M159.0.8154.74",
+    "url": "https://github.com/gz83/thorium/releases/download/M159.0.8154.74/thorium-browser_159.0.8154.74_AVX2.deb",
+    "sha256": "e1a6b7dcf8ce28b16a76fccce651b836744142e8215d9936390933fc1fbc3c33",
+    "executable": "opt/chromium.org/thorium/thorium",
+    "args": []
+  },
+  "camoucat": {
+    "version": "159.0-beta.48",
+    "url": "https://github.com/daijro/camoucat/releases/download/v159.0-beta.48/camoucat-159.0-beta.48-lin.x86_64.zip",
+    "sha256": "712e6b1c7485e040ac12b37444730c59623b79276260b99bb7c77295ac6d170b"
+  },
+  "waterfox": {
+    "version": "6.7.10",
+    "url": "https://cdn.waterfox.com/waterfox/releases/6.7.10/Linux_x86_64/waterfox-6.7.10.tar.bz2",
+    "sha256": "e22b00ec2c52b53d8d82791472a0e7d36c82ee8ef88f7aa6c112577453aaaeb7"
+  },
+  "librewolf": {
+    "version": "162.0.1-1",
+    "url": "https://dl.librewolf.net/librewolf/162.0.1-1/librewolf-162.0.1-1-linux-x86_64-package.tar.xz",
+    "sha256": "029657261048900c53d2fa7e90fcf093f746a1966e103e686949afd493dc60e7"
+  },
+  "palemoon": {
+    "version": "35.1.1",
+    "url": "https://rm-us.palemoon.org/release/palemoon-35.1.1.linux-x86_64-gtk3.tar.xz",
+    "sha256": "760a8c579e6ee7c0beb6fe9ca268d6b2cc1f6788e7c80cf88cbdcb371b946d5b",
+    "executable": "palemoon/palemoon",
+    "args": [
+      "-no-remote",
+      "-profile",
+      "{profile}",
+      "{url}"
+    ],
+    "kind": "gecko"
+  },
+  "basilisk": {
+    "version": "52.9.2026.12.20",
+    "url": "https://dl.basilisk-browser.org/basilisk-20261219005254.linux-x86_64-gtk3.tar.xz",
+    "sha256": "9adc543bf9a9b85f5f68da2db822e78754195a1fd009e39a2350d962d4a276bf",
+    "executable": "basilisk/basilisk",
+    "args": [
+      "-no-remote",
+      "-profile",
+      "{profile}",
+      "{url}"
+    ],
+    "kind": "gecko"
+  },
+  "firedragon": {
+    "version": "13.15.2",
+    "url": "https://gitlab.com/api/v4/projects/75420733/packages/generic/firedragon/13.15.2/firedragon-v13.15.2.linux-x64.tar.xz",
+    "sha256": "c2770cf41f8a2121cc8bbb1e3e585a6f4f7c772a042b2a7e508d8d5008c049fe",
+    "executable": "firedragon/firedragon",
+    "args": [
+      "-no-remote",
+      "-profile",
+      "{profile}",
+      "{url}"
+    ],
+    "kind": "gecko"
+  },
+  "ghostery": {
+    "version": "2024.8.2",
+    "url": "https://github.com/ghostery/user-agent-desktop/releases/download/2024-12-10/Ghostery-2024.8.2.en-US.linux.tar.gz",
+    "sha256": "df4dcb3f4137d1c9a73e33ecbe15d5bf5e48168f88f882680a407c43cf503fe2",
+    "executable": "Ghostery/Ghostery",
+    "args": [
+      "-no-remote",
+      "-profile",
+      "{profile}",
+      "{url}"
+    ],
+    "kind": "gecko"
+  },
+  "inbrowse": {
+    "url": "https://github.com/incordai/Inbrowse/releases/download/v0.4.2/inbrowse-x86_64-linux.tar.gz",
+    "sha256": "52a311522c9ef0201ef8d9f08e729bcad31e40a015e2b63ae3f423a9d2c7cc43",
+    "version": "v0.4.2"
+  },
+  "alacrium": {
+    "version": "159.0.8154.112-1",
+    "url": "https://github.com/brauliobo/alacrium/releases/download/M159.0.8154.112/alacrium-browser_159.0.8154.112_AVX.deb",
+    "sha256": "c8733f451447b31102773d5f362f6941eaa16051feaab4f126f4bbc87f61aae8",
+    "executable": "opt/alacrium-browser/alacrium",
+    "args": []
+  },
+  "ardia": {
+    "version": "0.2.53",
+    "url": "https://github.com/ardia-browser/ardia/releases/download/v0.2.53/Ardia-0.2.53-linux-x64.deb",
+    "sha256": "f7e854922571c8c557d34307f538ca1291ab7a5bc8f5e790ddf4932b0c1b2afc",
+    "executable": "usr/lib/ardia/ardia",
+    "args": []
+  },
+  "browseros": {
+    "version": "0.54.0.7",
+    "url": "https://github.com/browseros-ai/BrowserOS/releases/download/browserclaw/v0.54.0.7/BrowserOS_neo_v0.54.0.7_amd64.deb",
+    "sha256": "c5d0a3e73bf95497e977b3016d5c72b19f247fbf403c6a560409ebfabeeab90d",
+    "executable": "usr/lib/browserclaw/browserclaw",
+    "args": []
+  },
+  "compass": {
+    "version": "20261224.0134",
+    "url": "https://github.com/Compass-Browser/Compass/releases/download/v20261224.0134/Compass-20261224.0134-linux-x64.tar.xz",
+    "sha256": "129a11dcbe1209a1bf4b4a7564d13b5b6d968d43cf49eae80b9e24b37aa59445",
+    "executable": "Compass-20261224.0134-linux-x64/compass",
+    "args": []
+  },
+  "slimjet": {
+    "version": "52.0.2.0",
+    "url": "https://www.slimjetbrowser.com/release/archive/52.0.2.0/slimjet_amd64.deb",
+    "sha256": "09e0fda98768bb816da7f977e300033cd87e11a7b3fd0a0f332d1c47f7cc1975",
+    "executable": "opt/slimjet/flashpeak-slimjet",
+    "args": []
+  },
+  "chrome": {
+    "version": "159.0.8154.112",
+    "url": "https://dl.google.com/linux/direct/google-chrome-stable_current_amd64.deb",
+    "sha256": "41145cd1d7b45a1e6138cb5dd57af3ceadd500693c011638c9befc8be8cede84",
+    "executable": "opt/google/chrome/chrome"
+  }
+}

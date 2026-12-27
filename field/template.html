@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>51 browser configurations on a Tesla T4</title>
+<style>
+/* capy:page */
+.tools{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.page.wide .title,.page.wide .lede{max-width:100%}
+.page.wide .legend{margin-top:12px}
+select,input{border:1px solid var(--border-3);color:var(--text);background:var(--bg);border-radius:var(--radius-sm);font:inherit;max-width:100%;padding:6px 10px}
+#chart{display:block;width:100%;min-width:720px}
+#chart text{font-size:14px;fill:var(--muted-1)}
+#chart circle{cursor:pointer;stroke:var(--bg);stroke-width:1.6}
+#chart .active{stroke:var(--text);stroke-width:2.5}
+#chart .label{fill:var(--text);font-weight:600}
+#chart .grid{stroke:var(--border-2)}
+.dot{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:4px}
+.legend{display:flex;gap:6px 20px;flex-wrap:wrap;color:var(--muted-1);font-size:13px}
+.table button{color:inherit;font:inherit;background:none;border:0;padding:0;cursor:pointer;text-align:inherit;white-space:nowrap}
+.table tbody button{color:var(--primary-ink)}
+.table tbody tr:hover,.table tbody .focus{background:var(--secondary)}
+#detail{overflow-wrap:anywhere}
+#detail img{width:100%;max-width:540px;display:block}
+#detail .cols{align-items:start}
+.diagram{overflow:auto}
+#summary{font-variant-numeric:tabular-nums}
+.tabs{max-width:100%;flex-wrap:wrap}
+@media(max-width:600px){.tabs button{font-size:12px;padding:6px}.tools{gap:4px}.table th,.table td{padding:9px 6px}}
+</style>
+</head>
+<body>
+<main class="page wide">
+<header class="doc-head">
+<p class="kicker">Browser field test</p>
+<h1 class="title">51 browser configurations on a Tesla T4</h1>
+<p class="lede">@@LEDE@@</p>
+<p class="byline"><a href="https://x.com/athrix_codes" target="_blank" rel="noopener">Atharvsinh Jadav</a>, December 27, 2026</p>
+</header>
+<div class="stats block">@@STATS@@</div>
+<section id="overview">
+<h2>Score versus extraction time</h2>
+<p class="intro">Faster setups sit farther left. The score rewards accurate output, speed and dashboard captures. Color shows a separate WebGL 2 test. Select a point to inspect a run, or scroll across the chart on mobile.</p>
+<div class="legend" id="legend"></div>
+<div class="diagram block"><svg id="chart" viewBox="0 0 1080 370" role="group" aria-label="Score versus median 12,000-row extraction time on a logarithmic scale"></svg></div>
+<p class="intro">@@CHART@@ The dotted line connects results no other setup beat on both axes.</p>
+</section>
+<section id="detail">
+<h2>Inspect a configuration</h2>
+<div class="tools"><select id="pick" aria-label="Inspect configuration"></select><div class="tabs" id="steps" aria-label="Captured dashboard sample"></div></div>
+<div class="cols block">
+<div id="sample"></div>
+<div id="summary" aria-live="polite"></div>
+</div>
+</section>
+<section id="ranking">
+<h2>Full results</h2>
+<p class="intro">Choose a view, sort by any column or search by name. Select a name to inspect its capture and score. A dash means there was no complete, validated measurement. Equal scores share a rank.</p>
+<div class="tools">
+<div class="tabs" id="views" aria-label="Table view"></div>
+<input type="search" placeholder="Find a browser" aria-label="Find a browser" id="search">
+<select id="filter" aria-label="Filter results"><option value="">All 51 setups</option><option>Original</option><option>Added</option><option>Tesla T4</option><option>Software</option><option>Unattributed</option><option>No WebGL 2</option></select>
+</div>
+<div class="table block"><table><thead id="head"></thead><tbody id="list"></tbody></table></div>
+<p class="intro" id="note"></p>
+</section>
+<section id="method">
+<h2>What the timings include</h2>
+<p>The original 11 configurations and 40 additions ran one at a time on Debian 13 with seven logical CPUs, 24 GiB RAM and a 15 GiB Tesla T4. Each started with a clean profile. The same in-page script ran five rounds in one session, using a local server. This measures page work and data transfer, not automation-command overhead or internet latency. The previous 11-way scores use a different method.</p>
+<p>Each round read five saved catalog pages, fetched and extracted 12,000 rows, processed 24 parallel responses with 1,000 records each, then clicked a sort button. Cycle time is the median of the five sums. Load ran separately: 80 waves of four concurrent 400-row fetches and parses. The server checked every returned value and job ID.</p>
+<p>Each of the five task groups earns up to eight points for correct output. Four dashboard frames earn five points each when the color and position checks pass. For cycle time and load throughput, a complete series earns 20 times the square root of its speed relative to the fastest complete series. A missing series earns no speed points. Capture time, launch time and WebGL do not affect that score.</p>
+<h2>What counts as GPU evidence</h2>
+<p>After one warm-up, the page ran three sets of eight 1920 × 1080 shader draws. Each draw included two synchronized pixel reads. The WebGL view shows median set time divided by eight, not screen refresh rate. A valid run needs all 25 marker checks, changing sample pixels and positive timings. Only an explicit NVIDIA Tesla T4 renderer plus GPU memory in use at the host qualifies as a T4 result. A generic renderer stays unattributed even when the draw is fast.</p>
+<p>@@LIMITS@@</p>
+<p>Controllers and browser forks share engines. Some desktop browsers capture a virtual screen; others use browser APIs. Startup dialogs count against the ability to deliver a clean frame, not against DOM correctness. The small gaps between ranks are not evidence of statistically distinct performance.</p>
+</section>
+<footer>Source: measurements, captures and pinned builds from the <a target="_blank" rel="noopener" href="https://github.com/Atharvsinh-codez/browser-benchmark/tree/browser-field-test-51/field">51-configuration benchmark</a>. All displayed data is embedded in this file.</footer>
+</main>
+<script>
+const rows=@@ROWS@@,photos=@@PHOTOS@@
+const $=id=>document.getElementById(id)
+const groups={'Tesla T4':'var(--success)',Software:'var(--warning)',Unattributed:'var(--primary-ink)','No valid result':'var(--muted-3)'}
+const views={
+  Overall:[['rank','Rank'],['name','Configuration'],['score','Score ↓'],['cycle_ms','Cycle ms'],['jobs_s','Jobs/s'],['frames','Frames /4']],
+  Latency:[['name','Configuration'],['books_ms','Catalog ms'],['dom_ms','12k rows ms'],['api_ms','API ms'],['click_ms','Sort ms'],['launch_ms','Ready ms']],
+  Load:[['name','Configuration'],['jobs','Jobs /320'],['jobs_s','Jobs/s'],['wave_p95_ms','Wave p95 ms'],['checks','Checks /100']],
+  WebGL:[['name','Configuration'],['graphics','Renderer class'],['draw_ms','Draw ms'],['pixel_checks','Checks /25'],['unique_samples','Unique /25'],['device_mib','Device MiB']],
+  Points:[['name','Configuration'],['correctness','Output /40'],['visual','Frames /20'],['latency','Cycle /20'],['load','Load /20'],['score','Total /100']]
+}
+const notes={Overall:'Ranks are fixed to the full field. Score excludes graphics.',Latency:'Medians in milliseconds, except ready time, which was measured once from launch.',Load:'Jobs/s uses only timed four-job waves. The 95th percentile uses the nearest rank.',WebGL:'Device MiB is a host-wide NVIDIA memory snapshot after the test, not a browser allocation. Rendering times include readback.',Points:'Small discrepancies are from rounding individual components.'}
+let current=rows.find(r=>r.key==='blood'),step=0,view='Overall',sort='rank',dir=1
+const fmt=(v,n=2)=>v==null?'—':typeof v==='number'?v.toLocaleString('en-US',{maximumFractionDigits:n}):v
+const btn=(label,active)=>`<button type="button" aria-pressed="${active}">${label}</button>`
+function table(){
+  $('views').innerHTML=Object.keys(views).map(x=>btn(x,x===view)).join('')
+  const cols=views[view],num=k=>['name','graphics'].includes(k)?'':'num'
+  const visible=rows.filter(r=>r.name.toLowerCase().includes($('search').value.toLowerCase())&&(!$('filter').value||[r.cohort,r.graphics].includes($('filter').value)))
+  visible.sort((a,b)=>a[sort]==null?(b[sort]==null?0:1):b[sort]==null?-1:dir*(typeof a[sort]==='string'?a[sort].localeCompare(b[sort]):a[sort]-b[sort]))
+  $('head').innerHTML='<tr>'+cols.map(([k,h])=>`<th class="${num(k)}" aria-sort="${k!==sort?'none':dir>0?'ascending':'descending'}"><button type="button" data-key="${k}">${h.replace(' ↓','')}${sort===k?(dir>0?' ↑':' ↓'):''}</button></th>`).join('')+'</tr>'
+  $('list').innerHTML=visible.map(r=>`<tr class="${r===current?'focus':''}">${cols.map(([k])=>`<td class="${num(k)}">${k==='name'?`<button type="button" data-row="${r.key}">${r.name}</button>`:k==='score'?`<strong>${r.score.toFixed(2)}</strong>`:fmt(r[k],k==='draw_ms'?3:2)}</td>`).join('')}</tr>`).join('')||`<tr><td colspan="${cols.length}">No matching configurations.</td></tr>`
+  $('note').textContent=`Showing ${visible.length} of 51. ${notes[view]}`
+}
+function chart(){
+  const series=rows.filter(r=>r.dom_ms),values=series.map(r=>Math.log2(r.dom_ms))
+  const a=Math.floor(Math.min(...values)),b=Math.ceil(Math.max(...values)),low=Math.floor(Math.min(...series.map(r=>r.score))/10)*10
+  const x=r=>60+975*(Math.log2(r.dom_ms)-a)/(b-a), y=r=>300-(r.score-low)*268/(100-low)
+  let svg=`<rect x="60" y="32" width="487.5" height="134" fill="var(--success)" opacity=".08"/>`
+  for(let i=low;i<=100;i+=10)svg+=`<path class="grid" d="M60 ${y({score:i})} h975"/><text x="46" y="${y({score:i})+5}" text-anchor="end">${i}</text>`
+  for(let i=a;i<=b;i++)svg+=`<text x="${x({dom_ms:2**i})}" y="327" text-anchor="middle">${fmt(2**i)}</text>`
+  svg+='<text x="545" y="362" text-anchor="middle">Median extraction time in ms (log scale)</text><text x="60" y="17">Score / 100</text>'
+  let best=-1
+  const frontier=[...series].sort((a,b)=>a.dom_ms-b.dom_ms).filter(r=>{if(r.score<=best)return false;best=r.score;return true})
+  svg+=`<polyline points="${frontier.map(r=>x(r)+','+y(r)).join(' ')}" fill="none" stroke="var(--text)" stroke-width="1.5" stroke-dasharray="3 5"/>`
+  for(const r of series.reverse().sort((a,b)=>Number(a===current)-Number(b===current))){
+    const title=`${r.name}: ${r.score} points, ${fmt(r.dom_ms)} ms`
+    svg+=`<circle role="button" tabindex="0" aria-label="${title}" data-row="${r.key}" class="${current===r?'active':''}" cx="${x(r)}" cy="${y(r)}" r="${r===current?8:6}" fill="${groups[r.graphics]||groups['No valid result']}"><title>${title}</title></circle>`
+  }
+  if(current.dom_ms){
+    const xx=x(current),yy=y(current)
+    svg+=`<text class="label" text-anchor="${xx<790?'start':'end'}" x="${xx+(xx<790?12:-12)}" y="${yy-14}" stroke="var(--bg)" stroke-width="5" paint-order="stroke">${current.name} (${current.score})</text>`
+  }
+  $('chart').innerHTML=svg
+}
+function sample(){
+  const r=current,pic=photos[r.key][step]
+  $('steps').innerHTML=[1,2,3,4].map((n,i)=>btn('Frame '+n,i===step)).join('')
+  $('sample').innerHTML=pic?`<img alt="${r.name} dashboard sample ${step+1}" src="data:image/webp;base64,${pic}"><p class="intro">Sample ${step+1} from the test, cropped to the dashboard.</p>`:`<p>No verified capture for ${r.name} at sample ${step+1}.</p>`
+  $('summary').innerHTML=`<h3>${r.name} ranked ${r.rank} of 51</h3><p>Build ${r.version}. ${r.checks}/100 data checks and ${r.frames}/4 frames passed.</p><p><strong>${r.score.toFixed(2)} points</strong>: ${fmt(r.correctness)} for output, ${r.visual} for frames, ${fmt(r.latency)} for cycle time and ${fmt(r.load)} for load.</p><p>${r.graphics}${r.draw_ms?' at '+fmt(r.draw_ms,3)+' ms per draw':''}. ${r.renderer||r.outcome||''}</p>`
+}
+function select(key,scroll=false){
+  current=rows.find(r=>r.key===key);$('pick').value=key
+  chart();sample();table()
+  if(scroll)$('detail').scrollIntoView()
+}
+$('legend').innerHTML=Object.entries(groups).map(([n,c])=>`<span><i class="dot" style="background:${c}"></i>${n}</span>`).join('')
+$('pick').innerHTML=[...rows].sort((a,b)=>a.name.localeCompare(b.name)).map(r=>`<option value="${r.key}">${r.name}</option>`).join('')
+$('pick').onchange=e=>select(e.target.value)
+$('steps').onclick=e=>{if(e.target.tagName==='BUTTON'){step=Number(e.target.textContent.at(-1))-1;sample()}}
+$('views').onclick=e=>{if(e.target.tagName==='BUTTON'){view=e.target.textContent;sort=({Overall:'rank',Latency:'dom_ms',Load:'jobs_s',WebGL:'draw_ms',Points:'score'})[view];dir=['jobs_s','score'].includes(sort)?-1:1;table()}}
+$('chart').onclick=e=>{if(e.target.dataset.row)select(e.target.dataset.row)}
+$('chart').onkeydown=e=>{if(['Enter',' '].includes(e.key)&&e.target.dataset.row){e.preventDefault();select(e.target.dataset.row)}}
+$('list').onclick=e=>{if(e.target.dataset.row)select(e.target.dataset.row,true)}
+$('head').onclick=e=>{const k=e.target.dataset.key;if(k){dir=k===sort?-dir:1;sort=k;table()}}
+$('search').oninput=table
+$('filter').onchange=table
+select(current.key)
+</script>
+</body>
+</html>
