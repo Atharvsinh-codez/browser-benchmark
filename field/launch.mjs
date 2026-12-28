@@ -1,6 +1,7 @@
 import {chromium,firefox,webkit} from 'playwright'
 import shell from '@sparticuz/chromium'
 import puppeteer from 'puppeteer-core'
+import {createInterface} from 'node:readline'
 import {spawn,execFile} from 'node:child_process'
 import {readFileSync,writeFileSync,existsSync} from 'node:fs'
 import {resolve} from 'node:path'
@@ -85,7 +86,24 @@ export async function launch(key,url,ctrl){
     start(cmd,[...args,url])
     return
   }
-  if(services[key]){
+  if(key==='lumen'){
+    const fixture=new URL(url)
+    if(fixture.protocol!=='http:'||fixture.hostname!=='127.0.0.1'||!fixture.port)throw Error('Expected the loopback fixture')
+    start(resolve(root,'lumen/lumen'),['--loopback','--console','--stderr','--random','--tcp','0='+fixture.host,'--','serve'],{stdio:['ignore','pipe','inherit']})
+    // Lumen picks a free loopback port and writes its CDP URL to stdout.
+    const lines=createInterface({input:child.stdout})
+    const endpoint=await new Promise((resolve,reject)=>{
+      const timer=setTimeout(()=>reject(Error('Lumen startup timed out')),5000)
+      lines.once('line',resolve)
+      lines.once('close',()=>reject(Error('Lumen closed before advertising CDP')))
+      child.once('error',reject)
+      lines.once('close',()=>clearTimeout(timer))
+    }).finally(()=>lines.close())
+    if(!/^http:\/\/127\.0\.0\.1:\d+$/.test(endpoint))throw Error('Invalid Lumen endpoint')
+    await waitFor(endpoint+'/json/version')
+    b=await chromium.connectOverCDP(endpoint,{timeout:5000})
+    p=await b.newPage({viewport})
+  }else if(services[key]){
     const [cmd,...args]=services[key]
     if(key==='kite')Object.assign(env,{KITESURF_HOST:'127.0.0.1',KITESURF_PORT:String(port),KITESURF_NATIVE_EVAL:'1',KITESURF_VERSION:'2026.12.7',KITESURF_ALLOW_PRIVATE_NETWORK:'1'})
     else args.push('--port',String(port))

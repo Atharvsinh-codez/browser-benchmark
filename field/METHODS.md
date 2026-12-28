@@ -53,6 +53,8 @@ An incomplete timing series receives zero for its speed component. The square ro
 
 ## Reproduction
 
+The [optional Lumen adapter and Linux comparison](lumen/README.md) run separately from the 51 configurations above.
+
 Use a disposable Linux x86-64 VM without credentials, preferably with the same driver, Chrome package and OS. Test only the bundled loopback pages. Some builds are old, run without a browser sandbox, or allow loopback access. Browser startup may make unrelated background requests. Do not use this setup for third-party sites. Allow at least 35 GB for downloads and extraction.
 
 Run from the repository root. Python 3.11+, Pillow, GCC, npm, curl, git, unzip, xz, tar, dpkg-deb, Xvfb, xauth, D-Bus, Vulkan and the usual Playwright dependencies are needed. Install the Debian desktop packages `epiphany-browser falkon konqueror surf luakit qutebrowser vimb morph-browser libdbus-glib-1-2`. Exact tested package versions are in [results.csv](results.csv). The manifest hashes are authoritative; moving download URLs (notably Chrome stable) may require a matching archived file in `lab/downloads/`. No binaries are redistributed.
