@@ -25,7 +25,8 @@ def check(directory):
     for i, (row, key) in enumerate(zip(launches, expected)):
         assert (row["block"], row["slot"], row["build"]) == key
         assert (row["checks"], row["frames"], row["graphics"]) == ("100", "4", "Timeout")
-        assert all(float(row[k]) > 0 for k in ("launch_ms", "pss_mib", "capture_ms"))
+        diagnostics = [float(row[k]) for k in ("launch_ms", "pss_mib", "capture_ms")]
+        assert all(math.isfinite(v) and v > 0 for v in diagnostics)
         section = rounds[5*i:5*i+5]
         for j, record in enumerate(section, 1):
             assert (record["block"], record["slot"], record["build"]) == key
